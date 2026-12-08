@@ -625,13 +625,14 @@
   "editor.hover.delay": 2000,
   "chat.mcp.gallery.enabled": true,
 
-  "chat.viewSessions.orientation": "stacked",
-
   "agents.voice.voice": "harper_neutral",
 
   // "editor.hover.enabled": "on",
   // "editor.hover.sticky": false,
 
   "chat.editing.autoAcceptDelay": 1,
-  "chat.editing.revealNextChangeOnResolve": false
+  "chat.editing.revealNextChangeOnResolve": false,
+
+  "chat.viewSessions.orientation": "stacked",
+  "sessions.chatTimeline.display": "off"
 }
