@@ -193,6 +193,7 @@ Committer Date:  %ci %C(green)(%cr)%C(reset)%n\
 
 [credential]
     helper = cache
+	interactive = auto
 
 [init]
     defaultBranch = master
@@ -254,3 +255,22 @@ Committer Date:  %ci %C(green)(%cr)%C(reset)%n\
 [credential "azrepos:org/office"]
 	username = amralaa@microsoft.com
 	azureAuthority = https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47
+
+[include]
+	path = "/Users/amralaa/office_git_configs_mac.config" # Added by the 'git' ocheck. Office shared Git settings.
+[http]
+	version = HTTP/1.1
+[scalar]
+	repo = /Users/amralaa/Projects/Office-iOS/src
+[maintenance]
+	repo = /Users/amralaa/Projects/Office-iOS/src
+[office]
+	nuget-cache = /Users/amralaa/NugetCache
+[user]
+	name = Amr Alaa
+	email = amralaa@microsoft.com
+	domain = MIDDLEEAST
+[safe]
+	directory = /Users/amralaa/Projects/Office-iOS/src
+[trace2]
+	eventnesting = 7
