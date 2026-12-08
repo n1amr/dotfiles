@@ -633,6 +633,6 @@
   "chat.editing.autoAcceptDelay": 1,
   "chat.editing.revealNextChangeOnResolve": false,
 
-  "chat.viewSessions.orientation": "stacked",
+  "chat.viewSessions.orientation": "sideBySide",
   "sessions.chatTimeline.display": "off"
 }
