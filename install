@@ -196,6 +196,10 @@ safe_link "$DST_HOME/.shell_history" "$DOTFILES_CUSTOM_DIR/history/shell_history
 safe_link "$DST_HOME/.shell_history.bak" "$DOTFILES_CUSTOM_DIR/history/shell_history.bak"
 safe_link "$DST_HOME/.vimrc" "$DOTFILES_HOME/config/vim/vimrc"
 
+if [ "$(uname -s)" = 'Linux' ]; then
+    /bin/bash "$DOTFILES_HOME/config/copilot/install.sh" "$DST_HOME"
+fi
+
 generate_global_dotfiles_env () {
     local env_file="$1"
     touch "$env_file"

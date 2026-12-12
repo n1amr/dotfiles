@@ -118,6 +118,22 @@ And it creates XDG and app-specific links for areas such as:
 - shell history
 - Vim configuration
 
+## Personal Copilot on Linux
+
+The installer also links the personal instructions and writing skill from
+`config/copilot/` into the target home's `~/.copilot/`. To bootstrap only
+Copilot on Linux, without running the rest of the dotfiles installer:
+
+```bash
+bash ~/.dotfiles/config/copilot/install.sh
+```
+
+Existing files and links at either destination are preserved, even during a
+forced dotfiles install. The bootstrap does not write through symlinked
+`.copilot` or `.copilot/skills` directories. It does not install Copilot or
+manage credentials, sessions, or other settings. This setup targets the
+default `~/.copilot` location. Windows keeps its existing configuration.
+
 ## Custom Repository Behavior
 
 The installer expects `custom/` to be available. If `custom/.git` is missing, it attempts to clone the repository specified by `DOTFILES_CUSTOM_REPO_URL`, which defaults to `git@github.com:n1amr/dotfiles.custom`.

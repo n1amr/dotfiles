@@ -90,6 +90,19 @@ jobs:
           set -xv
           sh -xvue ./install -f
 
+      - name: Verify personal Copilot links
+        shell: bash
+        env:
+          HOME: /home/${{ matrix.params.user }}
+        run: |
+          set -eu
+          instructions="$HOME/.copilot/copilot-instructions.md"
+          skill="$HOME/.copilot/skills/writing-clearly-and-concisely"
+          test -L "$instructions"
+          test "$instructions" -ef config/copilot/copilot-instructions.md
+          test -L "$skill"
+          test "$skill/SKILL.md" -ef config/copilot/skills/writing-clearly-and-concisely/SKILL.md
+
       - name: Run on zsh
         env:
           USER: ${{ matrix.params.user }}

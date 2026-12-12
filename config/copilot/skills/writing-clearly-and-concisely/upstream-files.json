@@ -1,0 +1,74 @@
+[
+  {
+    "path": "LICENSE",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fc473440ee9ae27aa3d774bcd3888496ef0fad2d",
+    "size": 1072,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/fc473440ee9ae27aa3d774bcd3888496ef0fad2d"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/README.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "c0cc968ebfe0b5387ba71fec2af2374bfc90d3ef",
+    "size": 6078,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/c0cc968ebfe0b5387ba71fec2af2374bfc90d3ef"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/SKILL.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "215c9b290db4bccb1cf2f247f8e16ae2c5838f97",
+    "size": 3768,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/215c9b290db4bccb1cf2f247f8e16ae2c5838f97"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/elements-of-style/01-introductory.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6896b3a026148dffaf828394a4a03596a7e42f91",
+    "size": 303,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/6896b3a026148dffaf828394a4a03596a7e42f91"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/elements-of-style/02-elementary-rules-of-usage.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "7d8448491956b6bbb023ca0d44bbed3a67b5226d",
+    "size": 12168,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/7d8448491956b6bbb023ca0d44bbed3a67b5226d"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/elements-of-style/03-elementary-principles-of-composition.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "42dd60017601232d457b451a5823a234601b9614",
+    "size": 33622,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/42dd60017601232d457b451a5823a234601b9614"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/elements-of-style/04-a-few-matters-of-form.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "bad4a9c7c48d3786446b474868b2b5b63331b5e9",
+    "size": 4918,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/bad4a9c7c48d3786446b474868b2b5b63331b5e9"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/elements-of-style/05-words-and-expressions-commonly-misused.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fa4e2dc4e63a2209f30bdb86dd1758a864b32a7c",
+    "size": 22310,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/fa4e2dc4e63a2209f30bdb86dd1758a864b32a7c"
+  },
+  {
+    "path": "dist/plugins/writing-clearly-and-concisely/skills/writing-clearly-and-concisely/signs-of-ai-writing.md",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "54b387cef8630f8aff9f445a438b1dfcd207ced3",
+    "size": 94774,
+    "url": "https://api.github.com/repos/softaworks/agent-toolkit/git/blobs/54b387cef8630f8aff9f445a438b1dfcd207ced3"
+  }
+]

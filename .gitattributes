@@ -1,4 +1,6 @@
 /config/ipython/* linguist-vendored
+/config/copilot/install.sh text eol=lf
+/config/copilot/skills/** -text linguist-vendored
 /config/irssi/scripts/* linguist-vendored
 /config/vim/bundle/* linguist-vendored
 /config/vim/syntax/i3.vim linguist-vendored
