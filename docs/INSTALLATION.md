@@ -71,10 +71,24 @@ Performs a repo update workflow for both the main repo and `custom/`:
 - check out `master`
 - fetch and reset to `origin/master`
 - pull with rebase and recurse-submodules
-- update submodules recursively
+- update submodules recursively to the latest configured branch commits, using each remote's default branch when none is configured
 - re-run the installer in forced mode
 
 Because this command uses forceful Git operations and stashing, it should be treated as an opinionated personal maintenance command rather than a conservative updater.
+
+Submodule updates use `git submodule update --init --recursive --remote --checkout`.
+Git honors each submodule's configured branch (`.git/config` overrides `.gitmodules`),
+including Chroma's `legacy` branch, instead of forcing the root repository's `master`.
+Submodules are checked out at the remote branch tips in detached HEAD state, not
+reset to the commits pinned by the parent repository.
+
+The updater resets the main and custom repositories to `origin/master` before
+updating submodules. A local-only updater patch can therefore be overwritten during
+the update; it must reach the fetched branch before relying on an installed copy.
+
+Run the isolated branch-selection regression checks with
+`bash tests/dotfiles-update.sh`. They use temporary local Git repositories and
+execute only the updater's submodule commands, never its root reset or installer.
 
 ## What The Installer Links
 

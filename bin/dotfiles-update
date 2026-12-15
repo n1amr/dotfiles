@@ -24,9 +24,7 @@ for dir in "$CURRENT_DOTFILES" "$CURRENT_DOTFILES/custom"; do (
 
     git checkout -f -
 
-    git submodule update --init --recursive
-    git submodule foreach --recursive "git checkout -f \"$branch\""
-    git submodule update --init --recursive
+    git submodule update --init --recursive --remote --checkout
 ); done
 
 "$CURRENT_DOTFILES/install" -f
