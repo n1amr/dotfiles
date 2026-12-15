@@ -41,9 +41,11 @@ main() {
     local round
     local name
     for round in 'initial' 'existing'; do
+        git -C "$fixture_dir/legacy" symbolic-ref HEAD 'refs/heads/legacy'
         for name in 'legacy' 'main' 'master' 'nested'; do
             git -C "$fixture_dir/$name" commit --allow-empty -qm "$round remote tip"
         done
+        git -C "$fixture_dir/legacy" symbolic-ref HEAD 'refs/heads/lush'
 
         (
             cd "$fixture_dir/checkout"
